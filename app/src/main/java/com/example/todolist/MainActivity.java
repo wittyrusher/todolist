@@ -128,7 +128,6 @@ public class MainActivity extends AppCompatActivity implements TaskAdapter.OnTas
         getMenuInflater().inflate(R.menu.main_menu, menu);
         return true;
     }
-
     @Override
     public boolean onOptionsItemSelected(MenuItem item) {
         if (item.getItemId() == R.id.action_delete_completed) {
@@ -137,7 +136,6 @@ public class MainActivity extends AppCompatActivity implements TaskAdapter.OnTas
         }
         return super.onOptionsItemSelected(item);
     }
-
     private void deleteCompletedTasks() {
         for (Task task : taskList) {
             if (task.isCompleted()) {
